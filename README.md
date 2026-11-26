@@ -58,11 +58,10 @@
 | [**Hospital Management System V2**](https://github.com/AlakhyaIITM/hospital-management-v2) | Role-based hospital app with background jobs and caching | Flask, Vue.js, Redis, Celery |
 | [**Carmart**](https://github.com/AlakhyaIITM/Carmart) | Browse pre-owned cars, rent cabs and book buses in one place | Flask, HTML, Bootstrap |
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AlakhyaIITM&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlakhyaIITM&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlakhyaIITM&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 <br/>
 <img src="https://streak-stats.demolab.com?user=AlakhyaIITM&theme=tokyonight&hide_border=true"/>
 </div>
